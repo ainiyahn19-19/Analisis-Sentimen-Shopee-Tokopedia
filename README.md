@@ -1,5 +1,3 @@
-# Analisis-Sentimen-Shopee-Tokopedia
-Penelitian Analisis Sentimen Ulasan Pengguna Aplikasi Shopee dan Tokopedia
 # ANALISIS SENTIMEN ULASAN PENGGUNA APLIKASI SHOPEE DAN TOKOPEDIA
 
 ## Deskripsi Penelitian
