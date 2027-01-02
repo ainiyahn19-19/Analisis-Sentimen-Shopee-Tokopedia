@@ -1,0 +1,286 @@
+kelas,ada,tidak,support,pct,conf,uji,uji_benar
+Positif,,"tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, sangat, tapi, bagus, mantap, lambat, kenapa",48691,30.9,68.83,230,190
+Negatif,tidak,"belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus, pernah mengecewakan, puas, alhamdulillah, semoga, best, tidak perlu, pernah kecewa",31125,19.76,93.11,86,81
+Positif,belanja,"tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, tapi, mending, males, kecewa, mahal, mau",13767,8.74,97.04,33,31
+Positif,sangat,"tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, buruk, lambat, kecewa, sangat mengecewakan, mengganggu",12748,8.09,96.14,58,58
+Positif,bagus,"tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, sangat, tapi, kurang, cuma, cuman",7406,4.7,95.57,50,50
+Positif,mantap,"tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, sangat, tapi, bagus, ada, di",2940,1.87,99.35,27,27
+Negatif,iklan,"tidak, sesuai, murah, bagus, banyak banget, suka, maksa, ganggu, tolong, mengganggu, aplikasi, selalu, banyak, mana",2672,1.7,93.75,3,3
+Negatif,lama,"tidak, iklan, puas, semoga, bagus, membantu, belanja, sudah lama, agak, cepat, kadang, aku, buat, shopee",2530,1.61,97.35,5,5
+Negatif,"iklan, maksa","tidak, sesuai, murah, bagus, banyak banget, suka, gausah maksa, bintang, juga, sih, terlalu maksa",1638,1.04,100.0,4,4
+Positif,"tidak, belanja","padahal, tidak ribet, malah, tapi, tidak bisa, iklan, jelas, lama, spx, tolong, mudah, tidak perlu, tidak pernah",1583,1.0,64.75,7,6
+Negatif,tapi,"tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, sangat, murah, suka, bagus tapi, bagus",1233,0.78,76.48,1,0
+Positif,"tidak, bagus","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus tapi, tidak bagus, tolong, padahal, iklan, malah, tidak bisa",1215,0.77,59.34,3,3
+Negatif,"iklan, aplikasi","tidak, sesuai, murah, bagus, banyak banget, suka, maksa, ganggu, tolong, mengganggu, dan, tapi, aplikasi ini",1100,0.7,98.27,3,3
+Negatif,jelek,"tidak, iklan, lama, tolong, malah, dan, di, barang",1036,0.66,100.0,7,7
+Negatif,malah,"tidak, iklan, lama, tolong, kadang, di shopee, kasih, bagus, ya, juga, lebih, ke, jadi, mau",826,0.52,97.58,3,3
+Negatif,"iklan, ganggu","tidak, sesuai, murah, bagus, banyak banget, suka, maksa, saya, udah",787,0.5,100.0,5,5
+Negatif,tolong,"tidak, iklan, lama, dan, tapi tolong, belanja, suka, bagus, selalu, sangat, untuk, bisa, yang, iklannya",735,0.47,97.69,0,0
+Negatif,"iklan, tolong","tidak, sesuai, murah, bagus, banyak banget, suka, maksa, ganggu, iklan di, tapi",690,0.44,100.0,1,1
+Negatif,kenapa,"tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, sangat, tapi, bagus, mantap, lambat",625,0.4,97.28,6,6
+Negatif,"lama, shopee","tidak, iklan, puas, semoga, bagus, membantu, belanja, sudah lama, agak, cepat, kadang, aku, buat",574,0.36,93.9,0,0
+Negatif,lambat,"tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, sangat, tapi, bagus, mantap, di",572,0.36,98.08,1,1
+Negatif,padahal,"tidak, iklan, lama, tolong, malah, jelek, iklannya, belanja, bagus, udah, baru, lebih, bayar, dan",515,0.33,97.67,0,0
+Negatif,"iklan, mengganggu","tidak, sesuai, murah, bagus, banyak banget, suka, maksa, ganggu, tolong, banyak",465,0.3,100.0,2,2
+Negatif,"iklan, banyak","tidak, sesuai, murah, bagus, banyak banget, suka, maksa, ganggu, tolong, mengganggu, aplikasi, selalu, iklan nya",409,0.26,91.93,1,1
+Negatif,iklannya,"tidak, iklan, lama, tolong, malah, jelek, banyak, maksa, ganggu, mengganggu, dimana, aplikasi, banget",397,0.25,87.66,0,0
+Negatif,"iklan, mana","tidak, sesuai, murah, bagus, banyak banget, suka, maksa, ganggu, tolong, mengganggu, aplikasi, selalu, banyak",393,0.25,98.73,0,0
+Positif,"belanja, mau","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, tapi, mending, males, kecewa, mahal",293,0.19,77.13,2,2
+Positif,"tidak, belanja, tidak pernah","padahal, tidak ribet, malah, tapi, tidak bisa, iklan, jelas, lama, spx, tolong, mudah, tidak perlu",275,0.17,88.73,1,1
+Negatif,"tapi, bagus","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, sangat, murah, suka, bagus tapi",239,0.15,54.39,1,0
+Negatif,"malah, ke","tidak, iklan, lama, tolong, kadang, di shopee, kasih, bagus, ya, juga, lebih, ini",219,0.14,100.0,0,0
+Negatif,"sangat, buruk","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja",217,0.14,99.54,0,0
+Positif,"mantap, di","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, sangat, tapi, bagus, ada",210,0.13,96.67,0,0
+Negatif,"tapi, bagus tapi","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, sangat, murah, suka, nya",204,0.13,91.67,0,0
+Positif,"tidak, belanja, tidak ribet","padahal, ada, yang",201,0.13,100.0,1,1
+Negatif,"tolong, yang","tidak, iklan, lama, dan, tapi tolong, belanja, suka, bagus, selalu, sangat, untuk, bisa, saya",194,0.12,100.0,0,0
+Negatif,"tidak, bagus, tidak bisa","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus tapi, tidak bagus, tolong, padahal, iklan, malah",191,0.12,67.54,0,0
+Negatif,"iklannya, ganggu","tidak, iklan, lama, tolong, malah, jelek, banyak, maksa",183,0.12,100.0,3,3
+Positif,"belanja, tapi","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, murah, jadi, suka, sangat, nya",183,0.12,55.74,1,0
+Negatif,"malah, mau","tidak, iklan, lama, tolong, kadang, di shopee, kasih, bagus, ya, juga, lebih, ke, jadi",172,0.11,100.0,1,1
+Positif,"tidak, tidak ribet","belanja, di, dan",167,0.11,95.21,0,0
+Negatif,"padahal, udah","tidak, iklan, lama, tolong, malah, jelek, iklannya, belanja, bagus, nya",165,0.1,100.0,1,1
+Positif,"tidak, mantap","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, bisa, yang",160,0.1,88.12,0,0
+Negatif,"tidak, bagus, tidak bagus","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus tapi, dan, shopee, aplikasi",152,0.1,99.34,1,1
+Positif,"tidak, tidak perlu","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus, pernah mengecewakan, puas, alhamdulillah, semoga, best, iklan",147,0.09,68.71,0,0
+Positif,"tapi, suka","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, sangat, murah",137,0.09,56.93,1,1
+Negatif,"iklannya, banyak","tidak, iklan, lama, tolong, malah, jelek",137,0.09,73.72,0,0
+Negatif,"iklannya, maksa, iklannya maksa","tidak, iklan, lama, tolong, malah, jelek, banyak, aplikasi",136,0.09,100.0,1,1
+Negatif,"tidak, belanja, tapi","padahal, tidak ribet, malah, murah, kadang, bagus, sudah, iklan, sama, suka, di shopee, saya",136,0.09,71.32,0,0
+Positif,"tidak, tidak ribet, dan","belanja, di",125,0.08,99.2,0,0
+Positif,"tidak, tidak mengecewakan","belanja, tidak ribet, di, shopee, dan",123,0.08,97.56,0,0
+Negatif,"tolong, iklannya","tidak, iklan, lama, dan, tapi tolong, belanja, suka, bagus, selalu, sangat, untuk, bisa, yang",122,0.08,100.0,0,0
+Positif,"tidak, puas","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus, pernah mengecewakan, tidak puas, sangat puas, di",120,0.08,64.17,0,0
+Negatif,"tidak, semoga","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus, pernah mengecewakan, puas, alhamdulillah, ke, saya, shopee",120,0.08,50.0,0,0
+Negatif,"jelek, di","tidak, iklan, lama, tolong, malah, dan, aplikasi",117,0.07,98.29,0,0
+Negatif,"tolong, sangat","tidak, iklan, lama, dan, tapi tolong, belanja, suka, bagus, selalu",116,0.07,91.38,0,0
+Positif,"mantap, ada","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, sangat, tapi, bagus",116,0.07,95.69,0,0
+Negatif,"padahal, dan","tidak, iklan, lama, tolong, malah, jelek, iklannya, belanja, bagus, udah, baru, lebih, bayar",108,0.07,93.52,0,0
+Negatif,"lambat, di","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, sangat, tapi, bagus, mantap",105,0.07,92.38,1,1
+Negatif,"tidak, bagus, malah","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus tapi, tidak bagus, tolong, padahal, iklan",104,0.07,83.65,0,0
+Negatif,"tolong, bisa","tidak, iklan, lama, dan, tapi tolong, belanja, suka, bagus, selalu, sangat, untuk",103,0.07,95.15,0,0
+Negatif,"iklan, aplikasi, dan","tidak, sesuai, murah, bagus, banyak banget, suka, maksa, ganggu, tolong, mengganggu, ke",102,0.06,91.18,0,0
+Negatif,"iklannya, maksa, aplikasi","tidak, iklan, lama, tolong, malah, jelek, banyak",102,0.06,97.06,0,0
+Positif,"tapi, murah","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, sangat, bagus",101,0.06,57.43,0,0
+Negatif,"malah, bagus","tidak, iklan, lama, tolong, kadang, di shopee, kasih",100,0.06,91.0,0,0
+Negatif,"lama, cepat","tidak, iklan, puas, semoga, bagus, membantu, belanja, sudah lama, agak",99,0.06,80.81,0,0
+Negatif,"iklannya, banget","tidak, iklan, lama, tolong, malah, jelek, banyak, maksa, ganggu, mengganggu, dimana, aplikasi",98,0.06,80.61,0,0
+Negatif,"sangat, kecewa","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, buruk, lambat",98,0.06,92.86,0,0
+Negatif,"lama, belanja, di","tidak, iklan, puas, semoga, bagus, membantu, banget, dan",97,0.06,77.32,1,1
+Negatif,"iklannya, mengganggu","tidak, iklan, lama, tolong, malah, jelek, banyak, maksa, ganggu",97,0.06,98.97,1,1
+Positif,"tidak, pernah mengecewakan","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus",97,0.06,97.94,0,0
+Negatif,"iklan, bagus, aplikasi","tidak, sesuai, murah, bagus tapi, iklan shopee, maksa, ke",97,0.06,74.23,1,1
+Negatif,"iklan, maksa, terlalu maksa","tidak, sesuai, murah, bagus, banyak banget, suka, gausah maksa, bintang, juga, sih, nya",96,0.06,98.96,0,0
+Negatif,"tidak, belanja, tapi, sudah","padahal, tidak ribet, malah, murah, kadang, bagus, ini",96,0.06,84.38,0,0
+Positif,"tidak, semoga, shopee","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus, pernah mengecewakan, puas, alhamdulillah, ke, saya",96,0.06,67.71,0,0
+Negatif,"tidak, bagus, bagus tapi, tolong","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap",96,0.06,98.96,0,0
+Positif,"tidak, belanja, tidak perlu","padahal, tidak ribet, malah, tapi, tidak bisa, iklan, jelas, lama, spx, tolong, mudah, rumah",96,0.06,97.92,0,0
+Negatif,"malah, jadi","tidak, iklan, lama, tolong, kadang, di shopee, kasih, bagus, ya, juga, lebih, ke",96,0.06,94.79,0,0
+Negatif,"iklan, suka","tidak, sesuai, murah, bagus, banyak banget, tolong, masuk, banget",96,0.06,87.5,1,1
+Negatif,"iklannya, aplikasi","tidak, iklan, lama, tolong, malah, jelek, banyak, maksa, ganggu, mengganggu, dimana",96,0.06,94.79,0,0
+Positif,"tidak, mudah","belanja, tidak ribet, tidak mengecewakan, sangat membantu, aja, ke, tapi, saya, dan, barang",95,0.06,74.74,1,1
+Negatif,"malah, juga","tidak, iklan, lama, tolong, kadang, di shopee, kasih, bagus, ya",95,0.06,92.63,1,1
+Negatif,"tidak, belanja, tolong","padahal, tidak ribet, malah, tapi, tidak bisa, iklan, jelas, lama, spx",94,0.06,72.34,1,1
+Negatif,"tidak, puas, di","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus, pernah mengecewakan, tidak puas, sangat puas",93,0.06,55.91,0,0
+Negatif,"lama, kadang","tidak, iklan, puas, semoga, bagus, membantu, belanja, sudah lama, agak, cepat",93,0.06,83.87,0,0
+Negatif,"bagus, kurang","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, sangat, tapi",93,0.06,78.49,0,0
+Negatif,"tidak, bagus, bagus tapi, barang","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, tolong",93,0.06,84.95,0,0
+Negatif,"tidak, bagus, bagus tapi, di","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, tolong, barang, bisa",92,0.06,98.91,1,1
+Negatif,"lama, bagus","tidak, iklan, puas, semoga, bagus tapi, banget, dan, tapi",92,0.06,68.48,0,0
+Negatif,"iklan, bagus","tidak, sesuai, murah, bagus tapi, iklan shopee, maksa, ke, aplikasi",91,0.06,62.64,0,0
+Negatif,"tidak, belanja, malah","padahal, tidak ribet, lebih, pas, buat, ada, aplikasi",91,0.06,90.11,0,0
+Negatif,"sangat, lambat, pengiriman","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, buruk",91,0.06,96.7,1,1
+Negatif,"iklan, aplikasi, aplikasi ini","tidak, sesuai, murah, bagus, banyak banget, suka, maksa, ganggu, tolong, mengganggu, dan, tapi",91,0.06,92.31,0,0
+Negatif,"iklan, aplikasi, tapi","tidak, sesuai, murah, bagus, banyak banget, suka, maksa, ganggu, tolong, mengganggu, dan",91,0.06,92.31,0,0
+Negatif,"iklannya, maksa","tidak, iklan, lama, tolong, malah, jelek, banyak, aplikasi, iklannya maksa",91,0.06,98.9,0,0
+Negatif,"tidak, sangat membantu, tapi","belanja, tidak ribet, tidak mengecewakan",88,0.06,53.41,1,1
+Negatif,"tidak, belanja, tapi, saya","padahal, tidak ribet, malah, murah, kadang, bagus, sudah, iklan, sama, suka, di shopee",88,0.06,82.95,0,0
+Negatif,"jelek, dan","tidak, iklan, lama, tolong, malah",87,0.06,91.95,0,0
+Positif,"belanja, mahal","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, tapi, mending, males, kecewa",87,0.06,56.32,0,0
+Negatif,"malah, ya","tidak, iklan, lama, tolong, kadang, di shopee, kasih, bagus",87,0.06,90.8,0,0
+Negatif,"tolong, tapi tolong","tidak, iklan, lama, dan",87,0.06,77.01,0,0
+Negatif,"tidak, bagus, bagus tapi","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, tolong, barang, bisa, di, nya",87,0.06,90.8,0,0
+Negatif,"iklan, banyak banget","tidak, sesuai, murah, bagus, di",87,0.06,75.86,0,0
+Negatif,"iklan, bagus, iklan shopee","tidak, sesuai, murah, bagus tapi",86,0.05,95.35,1,0
+Negatif,"tidak, semoga, ke","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus, pernah mengecewakan, puas, alhamdulillah",86,0.05,79.07,0,0
+Positif,"belanja, kecewa","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, tapi, mending, males",86,0.05,51.16,1,1
+Negatif,"tolong, selalu","tidak, iklan, lama, dan, tapi tolong, belanja, suka, bagus",86,0.05,90.7,1,1
+Negatif,"belanja, males","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, tapi, mending",85,0.05,50.59,0,0
+Positif,"tidak, best","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus, pernah mengecewakan, puas, alhamdulillah, semoga",85,0.05,81.18,1,1
+Negatif,"tidak, belanja, padahal, suka",,83,0.05,66.27,0,0
+Negatif,"tolong, dan, belanja","tidak, iklan, lama",82,0.05,57.32,0,0
+Negatif,"tidak, semoga, saya","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus, pernah mengecewakan, puas, alhamdulillah, ke",82,0.05,65.85,0,0
+Negatif,"iklan, mengganggu, banyak","tidak, sesuai, murah, bagus, banyak banget, suka, maksa, ganggu, tolong",82,0.05,97.56,0,0
+Negatif,"tidak, belanja, tapi, di shopee","padahal, tidak ribet, malah, murah, kadang, bagus, sudah, iklan, sama, suka",82,0.05,60.98,3,2
+Positif,"tidak, belanja, tapi, murah","padahal, tidak ribet, malah",81,0.05,61.73,1,1
+Negatif,"sangat, lambat","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, buruk, pengiriman",80,0.05,90.0,0,0
+Negatif,"tidak, belanja, tidak bisa, mau","padahal, tidak ribet, malah, tapi",79,0.05,91.14,0,0
+Negatif,"tidak, belanja, padahal","suka, lebih, shopee, nya, saya",79,0.05,97.47,1,1
+Negatif,"lama, aku","tidak, iklan, puas, semoga, bagus, membantu, belanja, sudah lama, agak, cepat, kadang",79,0.05,84.81,0,0
+Negatif,"iklan, selalu","tidak, sesuai, murah, bagus, banyak banget, suka, maksa, ganggu, tolong, mengganggu, aplikasi",78,0.05,79.49,0,0
+Negatif,"iklan, tolong, tapi","tidak, sesuai, murah, bagus, banyak banget, suka, maksa, ganggu, iklan di",78,0.05,97.44,0,0
+Negatif,"tidak, belanja, malah, ada","padahal, tidak ribet, lebih, pas, buat",78,0.05,98.72,0,0
+Negatif,"bagus, cuman","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, sangat, tapi, kurang, cuma",77,0.05,61.04,0,0
+Negatif,"tolong, dan, di, ini","tidak, iklan, lama, belanja",77,0.05,94.81,2,2
+Negatif,"tolong, dan, shopee","tidak, iklan, lama, belanja, di",77,0.05,81.82,0,0
+Positif,"tidak, belanja, mudah, dan, shopee","padahal, tidak ribet, malah, tapi, tidak bisa, iklan, jelas, lama, spx, tolong",77,0.05,100.0,0,0
+Negatif,"padahal, bagus","tidak, iklan, lama, tolong, malah, jelek, iklannya, belanja, aplikasi",77,0.05,85.71,0,0
+Negatif,"iklan, aplikasi, dan, ke","tidak, sesuai, murah, bagus, banyak banget, suka, maksa, ganggu, tolong, mengganggu",76,0.05,96.05,2,2
+Negatif,"tapi, bagus tapi, nya","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, sangat, murah, suka",75,0.05,84.0,0,0
+Negatif,"tidak, bagus, tolong","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus tapi, tidak bagus, mau, untuk, lagi, tapi",75,0.05,90.67,0,0
+Positif,"tidak, belanja, tapi, kadang","padahal, tidak ribet, malah, murah",74,0.05,51.35,0,0
+Negatif,"tidak, bagus, iklan, aplikasi, nya","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus tapi, tidak bagus, tolong, padahal",73,0.05,86.3,0,0
+Positif,"belanja, tapi, suka","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, murah, jadi",73,0.05,75.34,0,0
+Positif,"tidak, mantap, yang","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, bisa",72,0.05,75.0,0,0
+Negatif,"tolong, untuk, yang","tidak, iklan, lama, dan, tapi tolong, belanja, suka, bagus, selalu, sangat",72,0.05,88.89,0,0
+Negatif,"tolong, suka","tidak, iklan, lama, dan, tapi tolong, belanja",72,0.05,84.72,0,0
+Positif,"tidak, mudah, tapi","belanja, tidak ribet, tidak mengecewakan, sangat membantu, aja, ke",72,0.05,63.89,2,1
+Negatif,"tolong, untuk","tidak, iklan, lama, dan, tapi tolong, belanja, suka, bagus, selalu, sangat, yang",72,0.05,97.22,0,0
+Negatif,"iklan, maksa, gausah maksa","tidak, sesuai, murah, bagus, banyak banget, suka",72,0.05,84.72,0,0
+Negatif,"tidak, belanja, tidak bisa, yang","padahal, tidak ribet, malah, tapi, mau, ini",72,0.05,62.5,0,0
+Positif,"belanja, tapi, sangat","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, murah, jadi, suka",71,0.05,69.01,0,0
+Negatif,"lama, bagus, banget","tidak, iklan, puas, semoga, bagus tapi",71,0.05,74.65,0,0
+Positif,"tidak, puas, sangat puas","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus, pernah mengecewakan, tidak puas",71,0.05,90.14,0,0
+Negatif,"malah, lebih","tidak, iklan, lama, tolong, kadang, di shopee, kasih, bagus, ya, juga",70,0.04,92.86,0,0
+Positif,"belanja, tapi, murah","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal",70,0.04,82.86,0,0
+Positif,"tidak, mudah, dan","belanja, tidak ribet, tidak mengecewakan, sangat membantu, aja, ke, tapi, saya, barang",70,0.04,90.0,1,1
+Negatif,"iklan, banyak, iklan nya","tidak, sesuai, murah, bagus, banyak banget, suka, maksa, ganggu, tolong, mengganggu, aplikasi, selalu",70,0.04,72.86,0,0
+Negatif,"iklan, bagus, maksa","tidak, sesuai, murah, bagus tapi, iklan shopee",70,0.04,92.86,0,0
+Positif,"tidak, tidak ribet, di",belanja,70,0.04,82.86,1,0
+Negatif,"sangat, sangat mengecewakan","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, buruk, lambat, kecewa",70,0.04,100.0,0,0
+Negatif,"tidak, belanja, jelas","padahal, tidak ribet, malah, tapi, tidak bisa, iklan, yang",69,0.04,97.1,0,0
+Negatif,"sangat, mengganggu","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, buruk, lambat, kecewa, sangat mengecewakan",69,0.04,97.1,0,0
+Negatif,"padahal, baru","tidak, iklan, lama, tolong, malah, jelek, iklannya, belanja, bagus, udah",69,0.04,88.41,0,0
+Negatif,"tolong, yang, saya","tidak, iklan, lama, dan, tapi tolong, belanja, suka, bagus, selalu, sangat, untuk, bisa",69,0.04,98.55,0,0
+Negatif,"iklan, bagus, bagus tapi, banget","tidak, sesuai, murah",69,0.04,100.0,0,0
+Positif,"tidak, belanja, mudah","padahal, tidak ribet, malah, tapi, tidak bisa, iklan, jelas, lama, spx, tolong, dan, shopee",69,0.04,98.55,0,0
+Negatif,"bagus, cuma, bagus cuma","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, sangat, tapi, kurang",68,0.04,60.29,0,0
+Negatif,"tidak, bagus, padahal, tapi","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus tapi, tidak bagus, tolong, udah",68,0.04,79.41,0,0
+Negatif,"tidak, belanja, padahal, shopee","suka, lebih, tidak ada, yang, tapi",68,0.04,86.76,0,0
+Positif,"tidak, belanja, tidak perlu, rumah","padahal, tidak ribet, malah, tapi, tidak bisa, iklan, jelas, lama, spx, tolong, mudah",67,0.04,100.0,1,1
+Negatif,"tidak, belanja, padahal, nya","suka, lebih, shopee",67,0.04,100.0,0,0
+Positif,"lama, bagus, dan","tidak, iklan, puas, semoga, bagus tapi, banget",67,0.04,58.21,1,1
+Negatif,"tolong, dan, di","tidak, iklan, lama, belanja, ini, lagi, yang",67,0.04,83.58,1,0
+Negatif,"tolong, dan","tidak, iklan, lama, belanja, di, shopee, yang",67,0.04,73.13,0,0
+Negatif,"lama, agak","tidak, iklan, puas, semoga, bagus, membantu, belanja, sudah lama",66,0.04,63.64,0,0
+Positif,"lama, puas","tidak, iklan",66,0.04,86.36,1,1
+Negatif,"padahal, belanja","tidak, iklan, lama, tolong, malah, jelek, iklannya, shopee",66,0.04,86.36,0,0
+Negatif,"tidak, puas, tidak puas","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus, pernah mengecewakan",65,0.04,92.31,0,0
+Negatif,"tidak, bagus, tolong, mau","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus tapi, tidak bagus",64,0.04,96.88,0,0
+Negatif,"tidak, bagus, bagus tapi, bisa","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, tolong, barang, di",64,0.04,84.38,0,0
+Negatif,"iklan, maksa, terlalu maksa, nya","tidak, sesuai, murah, bagus, banyak banget, suka, gausah maksa, bintang, juga, sih",64,0.04,100.0,0,0
+Negatif,"tidak, belanja, malah, buat","padahal, tidak ribet, lebih, pas",64,0.04,87.5,0,0
+Negatif,"tolong, bagus, di","tidak, iklan, lama, dan, tapi tolong, belanja, suka",63,0.04,87.3,0,0
+Negatif,"tidak, bagus, iklan","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus tapi, tidak bagus, tolong, padahal, aplikasi",63,0.04,76.19,0,0
+Negatif,"tidak, belanja, tidak bisa, di","padahal, tidak ribet, malah, tapi, mau, ini, yang",63,0.04,79.37,0,0
+Negatif,"tidak, belanja, tapi, suka","padahal, tidak ribet, malah, murah, kadang, bagus, sudah, iklan, sama",63,0.04,49.21,0,0
+Positif,"tidak, alhamdulillah","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus, pernah mengecewakan, puas, shopee",62,0.04,83.87,0,0
+Negatif,"tidak, bagus, tidak bagus, aplikasi","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus tapi, dan, shopee",62,0.04,100.0,0,0
+Negatif,"lama, belanja, dan","tidak, iklan, puas, semoga, bagus, membantu, banget",62,0.04,50.0,0,0
+Positif,"tidak, mudah, saya","belanja, tidak ribet, tidak mengecewakan, sangat membantu, aja, ke, tapi",62,0.04,66.13,0,0
+Positif,"tidak, pernah kecewa","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus, pernah mengecewakan, puas, alhamdulillah, semoga, best, tidak perlu",62,0.04,87.1,0,0
+Negatif,"tidak, belanja, iklan, ke","padahal, tidak ribet, malah, tapi, tidak bisa",62,0.04,95.16,0,0
+Positif,"tidak, sangat membantu","belanja, tidak ribet, tidak mengecewakan, tapi, nya, bisa, tidak ada, di, yang",62,0.04,95.16,0,0
+Positif,"tidak, mudah, barang","belanja, tidak ribet, tidak mengecewakan, sangat membantu, aja, ke, tapi, saya, dan",61,0.04,81.97,0,0
+Positif,"lama, semoga","tidak, iklan, puas",61,0.04,77.05,0,0
+Negatif,"padahal, belanja, shopee","tidak, iklan, lama, tolong, malah, jelek, iklannya",61,0.04,73.77,0,0
+Negatif,"tolong, dan, di, yang","tidak, iklan, lama, belanja, ini, lagi",61,0.04,81.97,0,0
+Negatif,"tidak, belanja, tidak bisa","padahal, tidak ribet, malah, tapi, mau, ini, yang, di",61,0.04,73.77,0,0
+Negatif,"iklan, maksa, sih","tidak, sesuai, murah, bagus, banyak banget, suka, gausah maksa, bintang, juga",61,0.04,98.36,1,1
+Negatif,"iklan, suka, banget","tidak, sesuai, murah, bagus, banyak banget, tolong, masuk",61,0.04,75.41,0,0
+Positif,"tidak, mantap, bisa","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah",60,0.04,68.33,0,0
+Positif,"tidak, tidak mengecewakan, di","belanja, tidak ribet",60,0.04,90.0,0,0
+Negatif,"tidak, belanja, padahal, lebih",suka,60,0.04,83.33,0,0
+Negatif,"tolong, dan, di, lagi","tidak, iklan, lama, belanja, ini",60,0.04,91.67,1,1
+Positif,"tidak, belanja, mudah, shopee","padahal, tidak ribet, malah, tapi, tidak bisa, iklan, jelas, lama, spx, tolong, dan",60,0.04,88.33,1,1
+Negatif,"tidak, bagus, padahal, udah","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus tapi, tidak bagus, tolong",59,0.04,93.22,1,1
+Negatif,"tidak, bagus, tolong, untuk","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus tapi, tidak bagus, mau",59,0.04,77.97,0,0
+Negatif,"tidak, belanja, tapi, sudah, ini","padahal, tidak ribet, malah, murah, kadang, bagus",59,0.04,91.53,0,0
+Positif,"tidak, sangat membantu, bisa","belanja, tidak ribet, tidak mengecewakan, tapi, nya",59,0.04,79.66,0,0
+Positif,"tidak, tidak mengecewakan, dan","belanja, tidak ribet, di, shopee",59,0.04,98.31,0,0
+Negatif,"tidak, belanja, lama, dan","padahal, tidak ribet, malah, tapi, tidak bisa, iklan, jelas",59,0.04,61.02,0,0
+Negatif,"tolong, dan, yang","tidak, iklan, lama, belanja, di, shopee",59,0.04,69.49,0,0
+Negatif,"iklan, tolong, iklan di","tidak, sesuai, murah, bagus, banyak banget, suka, maksa, ganggu",58,0.04,96.55,0,0
+Negatif,"tidak, belanja, tidak bisa, ini","padahal, tidak ribet, malah, tapi, mau",58,0.04,84.48,0,0
+Negatif,"tidak, belanja, padahal, saya","suka, lebih, shopee, nya",58,0.04,91.38,0,0
+Negatif,"jelek, di, aplikasi","tidak, iklan, lama, tolong, malah, dan",58,0.04,98.28,0,0
+Negatif,"tidak, belanja, tapi, bagus, shopee","padahal, tidak ribet, malah, murah, kadang",58,0.04,67.24,0,0
+Negatif,"tidak, bagus, tolong, lagi","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus tapi, tidak bagus, mau, untuk",58,0.04,94.83,0,0
+Positif,"tidak, sangat membantu, di","belanja, tidak ribet, tidak mengecewakan, tapi, nya, bisa, tidak ada",57,0.04,87.72,0,0
+Negatif,"tidak, mudah, ke","belanja, tidak ribet, tidak mengecewakan, sangat membantu, aja",57,0.04,54.39,0,0
+Negatif,"malah, di shopee","tidak, iklan, lama, tolong, kadang",57,0.04,75.44,0,0
+Negatif,"tidak, belanja, iklan","padahal, tidak ribet, malah, tapi, tidak bisa, ke, shopee",57,0.04,85.96,0,0
+Negatif,"tidak, bagus, padahal","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus tapi, tidak bagus, tolong, udah, tapi, di",57,0.04,91.23,0,0
+Negatif,"iklan, ganggu, saya","tidak, sesuai, murah, bagus, banyak banget, suka, maksa, ganggu banget",57,0.04,96.49,0,0
+Negatif,"iklan, maksa, juga, banget","tidak, sesuai, murah, bagus, banyak banget, suka, gausah maksa, bintang",57,0.04,100.0,0,0
+Negatif,"belanja, mending","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, tapi",57,0.04,75.44,0,0
+Negatif,"tolong, belanja, shopee","tidak, iklan, lama, dan, tapi tolong",57,0.04,85.96,1,1
+Negatif,"lama, sudah lama","tidak, iklan, puas, semoga, bagus, membantu, belanja, shopee",57,0.04,73.68,0,0
+Negatif,"padahal, udah, nya","tidak, iklan, lama, tolong, malah, jelek, iklannya, belanja, bagus",56,0.04,98.21,0,0
+Negatif,"malah, kadang","tidak, iklan, lama, tolong",56,0.04,75.0,0,0
+Positif,"tidak, sangat membantu, tidak ada","belanja, tidak ribet, tidak mengecewakan, tapi, nya, bisa",56,0.04,98.21,0,0
+Negatif,"padahal, lebih","tidak, iklan, lama, tolong, malah, jelek, iklannya, belanja, bagus, udah, baru",56,0.04,87.5,0,0
+Negatif,"tidak, bagus, iklan, aplikasi","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus tapi, tidak bagus, tolong, padahal, nya",56,0.04,92.86,0,0
+Negatif,"tidak, belanja, iklan, shopee","padahal, tidak ribet, malah, tapi, tidak bisa, ke",56,0.04,80.36,0,0
+Negatif,"iklan, suka, masuk","tidak, sesuai, murah, bagus, banyak banget, tolong",56,0.04,94.64,0,0
+Negatif,"tidak, belanja, tapi, sama","padahal, tidak ribet, malah, murah, kadang, bagus, sudah, iklan",56,0.04,91.07,0,0
+Negatif,"tidak, tidak perlu, iklan","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus, pernah mengecewakan, puas, alhamdulillah, semoga, best",56,0.04,91.07,0,0
+Negatif,"tolong, bagus","tidak, iklan, lama, dan, tapi tolong, belanja, suka, di",56,0.04,87.5,0,0
+Negatif,"lama, belanja, banget","tidak, iklan, puas, semoga, bagus, membantu",56,0.04,91.07,2,1
+Positif,"tidak, mudah, dan, barang","belanja, tidak ribet, tidak mengecewakan, sangat membantu, aja, ke, tapi, saya",56,0.04,85.71,0,0
+Negatif,"tolong, belanja","tidak, iklan, lama, dan, tapi tolong, shopee",56,0.04,80.36,0,0
+Negatif,"iklan, murah","tidak, sesuai",56,0.04,57.14,0,0
+Positif,"bagus, cuma","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, sangat, tapi, kurang, bagus cuma",56,0.04,55.36,0,0
+Negatif,"tidak, bagus, padahal, di","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus tapi, tidak bagus, tolong, udah, tapi",55,0.03,80.0,0,0
+Negatif,"tidak, belanja, tapi, iklan","padahal, tidak ribet, malah, murah, kadang, bagus, sudah",55,0.03,92.73,0,0
+Negatif,"tidak, belanja, malah, pas","padahal, tidak ribet, lebih",55,0.03,83.64,0,0
+Negatif,"tidak, belanja, tapi, bagus","padahal, tidak ribet, malah, murah, kadang, shopee",55,0.03,50.91,0,0
+Positif,"iklan, sesuai",tidak,55,0.03,69.09,0,0
+Negatif,"iklan, ganggu, udah","tidak, sesuai, murah, bagus, banyak banget, suka, maksa, saya",55,0.03,98.18,0,0
+Negatif,"jelek, barang","tidak, iklan, lama, tolong, malah, dan, di",55,0.03,98.18,1,1
+Negatif,"lama, buat, yang","tidak, iklan, puas, semoga, bagus, membantu, belanja, sudah lama, agak, cepat, kadang, aku",55,0.03,89.09,0,0
+Negatif,"malah, kasih","tidak, iklan, lama, tolong, kadang, di shopee",55,0.03,80.0,1,1
+Negatif,"tidak, belanja, padahal, shopee, tapi","suka, lebih, tidak ada, yang",55,0.03,81.82,0,0
+Negatif,"tidak, belanja, spx","padahal, tidak ribet, malah, tapi, tidak bisa, iklan, jelas, lama",55,0.03,92.73,0,0
+Positif,"tidak, sangat membantu, nya","belanja, tidak ribet, tidak mengecewakan, tapi",55,0.03,76.36,0,0
+Negatif,"tidak, bagus, tidak bagus, shopee","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus tapi, dan",55,0.03,98.18,0,0
+Negatif,"malah, ke, ini","tidak, iklan, lama, tolong, kadang, di shopee, kasih, bagus, ya, juga, lebih",55,0.03,98.18,0,0
+Positif,"tidak, sangat membantu, yang","belanja, tidak ribet, tidak mengecewakan, tapi, nya, bisa, tidak ada, di",54,0.03,94.44,2,1
+Negatif,"iklan, maksa, bintang","tidak, sesuai, murah, bagus, banyak banget, suka, gausah maksa",54,0.03,94.44,0,0
+Negatif,"iklan, bagus, bagus tapi","tidak, sesuai, murah, banget, nya",54,0.03,98.15,1,1
+Negatif,"padahal, bagus, aplikasi","tidak, iklan, lama, tolong, malah, jelek, iklannya, belanja",54,0.03,90.74,0,0
+Negatif,"belanja, tapi, nya","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, murah, jadi, suka, sangat",54,0.03,57.41,0,0
+Negatif,"tidak, belanja, lama, belanja di","padahal, tidak ribet, malah, tapi, tidak bisa, iklan, jelas, dan",54,0.03,83.33,0,0
+Negatif,"belanja, tapi, jadi","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, murah",53,0.03,66.04,0,0
+Negatif,"lama, bagus, bagus tapi","tidak, iklan, puas, semoga",53,0.03,92.45,0,0
+Negatif,"tidak, belanja, malah, aplikasi","padahal, tidak ribet, lebih, pas, buat, ada",53,0.03,96.23,0,0
+Positif,"lama, membantu","tidak, iklan, puas, semoga, bagus",53,0.03,60.38,0,0
+Positif,"tidak, belanja, tidak ribet, ada",padahal,53,0.03,88.68,0,0
+Negatif,"iklan, bagus, ke","tidak, sesuai, murah, bagus tapi, iklan shopee, maksa",53,0.03,88.68,0,0
+Negatif,"iklan, bagus, bagus tapi, nya","tidak, sesuai, murah, banget",53,0.03,96.23,1,0
+Negatif,"iklannya, dimana","tidak, iklan, lama, tolong, malah, jelek, banyak, maksa, ganggu, mengganggu",53,0.03,100.0,0,0
+Negatif,"tidak, belanja, malah, lebih","padahal, tidak ribet",53,0.03,71.7,0,0
+Negatif,"tidak, belanja, padahal, shopee, yang, dan","suka, lebih, tidak ada",52,0.03,94.23,1,1
+Positif,"tidak, belanja, mudah, dan","padahal, tidak ribet, malah, tapi, tidak bisa, iklan, jelas, lama, spx, tolong, shopee",52,0.03,98.08,0,0
+Negatif,"tidak, belanja, lama","padahal, tidak ribet, malah, tapi, tidak bisa, iklan, jelas, dan, belanja di",52,0.03,84.62,0,0
+Positif,"tidak, tidak mengecewakan, shopee","belanja, tidak ribet, di",52,0.03,100.0,0,0
+Negatif,"lama, buat","tidak, iklan, puas, semoga, bagus, membantu, belanja, sudah lama, agak, cepat, kadang, aku, yang",52,0.03,88.46,2,2
+Negatif,"lama, belanja","tidak, iklan, puas, semoga, bagus, membantu, banget, dan, di",52,0.03,65.38,0,0
+Negatif,"tidak, bagus, tolong, tapi","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus tapi, tidak bagus, mau, untuk, lagi",52,0.03,82.69,0,0
+Negatif,"lama, bagus, tapi","tidak, iklan, puas, semoga, bagus tapi, banget, dan",52,0.03,51.92,0,0
+Positif,"tidak, belanja, tidak ribet, yang","padahal, ada",52,0.03,94.23,0,0
+Negatif,"tidak, belanja, jelas, yang","padahal, tidak ribet, malah, tapi, tidak bisa, iklan",51,0.03,90.2,0,0
+Negatif,"tidak, belanja, padahal, shopee, tidak ada","suka, lebih",51,0.03,98.04,0,0
+Negatif,"tidak, mudah, aja","belanja, tidak ribet, tidak mengecewakan, sangat membantu",51,0.03,62.75,0,0
+Negatif,"tidak, belanja, padahal, shopee, yang","suka, lebih, tidak ada, dan",51,0.03,92.16,0,0
+Negatif,"tidak, bagus, bagus tapi, bisa, di","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, tolong, barang",51,0.03,92.16,1,1
+Negatif,"lama, sudah lama, shopee","tidak, iklan, puas, semoga, bagus, membantu, belanja",51,0.03,56.86,0,0
+Positif,"tapi, murah, bagus","tidak, iklan, lama, tolong, malah, jelek, iklannya, padahal, belanja, sangat",50,0.03,82.0,0,0
+Negatif,"padahal, bayar","tidak, iklan, lama, tolong, malah, jelek, iklannya, belanja, bagus, udah, baru, lebih",50,0.03,88.0,0,0
+Positif,"tidak, alhamdulillah, shopee","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus, pernah mengecewakan, puas",50,0.03,78.0,0,0
+Negatif,"iklan, maksa, juga","tidak, sesuai, murah, bagus, banyak banget, suka, gausah maksa, bintang, banget",50,0.03,96.0,0,0
+Negatif,"iklan, suka, tolong","tidak, sesuai, murah, bagus, banyak banget",50,0.03,98.0,1,1
+Negatif,"iklan, ganggu, saya, ganggu banget","tidak, sesuai, murah, bagus, banyak banget, suka, maksa",50,0.03,100.0,0,0
+Negatif,"iklan, banyak banget, di","tidak, sesuai, murah, bagus",50,0.03,88.0,0,0
+Negatif,"tidak, bagus, bagus tapi, nya","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, tolong, barang, bisa, di",50,0.03,96.0,0,0
+Negatif,"tidak, bagus, tidak bagus, dan","belanja, tidak ribet, tidak mengecewakan, sangat membantu, mudah, mantap, bagus tapi",50,0.03,94.0,0,0
