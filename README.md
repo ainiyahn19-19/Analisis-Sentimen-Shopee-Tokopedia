@@ -1,89 +1,55 @@
-# ANALISIS SENTIMEN ULASAN PENGGUNA APLIKASI SHOPEE DAN TOKOPEDIA
+# Analisis Sentimen Ulasan Tokopedia dan Shopee dengan Random Forest dan Decision Tree
 
-## Deskripsi Penelitian
+Kode dan data pendukung penelitian klasifikasi sentimen ulasan aplikasi Tokopedia dan Shopee di Google Play Store (1 Januari–31 Oktober 2026).
 
-Repository ini merupakan dokumentasi kode program dan hasil penelitian dengan judul:
+## Struktur repositori
 
-**Analisis Sentimen Ulasan Pengguna Aplikasi Tokopedia dan Shopee: Perbandingan Random Forest dan Decision Tree dengan Optimasi Hyperparameter.**
+| Folder / berkas | Isi |
+|---|---|
+| `notebooks/analisis_sentimen_Tokopedia.ipynb` | Alur penelitian Tokopedia |
+| `notebooks/analisis_sentimen_Shopee.ipynb` | Alur penelitian Shopee |
+| `notebooks/cell_pohon_pangkas.py` | Decision Tree pangkas dan ekstraksi aturan IF-THEN |
+| `data/train_*.csv.gz` | Data latih setelah praproses dan deduplikasi (label IndoBERT) |
+| `data/test_*_600.csv` | Data uji independen berlabel manusia |
+| `data/validasi_label_*.csv` | Label dua anotator (a1, a2) dan label akhir |
+| `hasil/kamus_normalisasi.csv` | Kamus normalisasi kata |
+| `hasil/cv_results_*.xlsx` | Skor validasi silang seluruh kandidat hyperparameter |
+| `hasil/aturan_dt_pangkas_*.csv` | Aturan IF-THEN lengkap |
 
-Penelitian ini menganalisis sentimen ulasan pengguna aplikasi Shopee dan Tokopedia yang diperoleh dari Google Play Store. Penelitian menggunakan algoritma Random Forest dan Decision Tree untuk membandingkan kinerja klasifikasi sentimen sebelum dan sesudah optimasi hyperparameter.
+Kolom label: `y` / `label_final` (0 = negatif, 1 = positif).
 
-Selain itu, penelitian menggunakan IndoBERT untuk pelabelan sentimen, Cohen's Kappa untuk mengukur kesepakatan antar-anotator, serta ekstraksi aturan keputusan IF–THEN dari Decision Tree.
+## Alur penelitian
+1. Pengumpulan dan pembersihan ulasan (rating 3 dikeluarkan).
+2. Pelabelan dengan IndoBERT (`mdhugol/indonesia-bert-sentiment-classification`), kelas netral dibuang.
+3. Validasi 600 ulasan per aplikasi oleh dua anotator (Cohen's Kappa) dan adjudikasi anotator ketiga.
+4. Deduplikasi data latih, lalu ekstraksi fitur TF-IDF (unigram dan bigram, 15.000 fitur).
+5. Decision Tree dan Random Forest: parameter bawaan dan RandomizedSearchCV.
+6. Evaluasi, bootstrap CI, dan uji McNemar (koreksi Holm).
+7. Aturan IF-THEN dari Decision Tree pangkas dan feature importance Random Forest.
 
-## Sumber Data
+## Ruang pencarian (30 iterasi, 3-fold, F1-Macro)
+- **Decision Tree:** max_depth {None, 10, 20, 30, 50, 70}; min_samples_split {2, 5, 10, 20}; min_samples_leaf {1, 2, 5, 10}; max_features {None, sqrt, log2}; class_weight {None, balanced}
+- **Random Forest:** n_estimators {100, 200, 300, 400}; max_depth {None, 20, 40, 60}; min_samples_split {2, 5, 10}; min_samples_leaf {1, 2, 4}; max_features {sqrt, log2}; class_weight {None, balanced}
+- **random_state** (validasi silang, Random Forest, Decision Tree): Tokopedia 84, 201, 202; Shopee 42, 101, 102
 
-Data penelitian berasal dari ulasan pengguna aplikasi Shopee dan Tokopedia pada Google Play Store.
+## Hasil utama (F1-Macro data uji)
 
-Periode pengumpulan data: **1 Januari 2026 – 31 Oktober 2026.**
+| Model | Tokopedia | Shopee |
+|---|---|---|
+| Decision Tree bawaan | 0,9153 | 0,9320 |
+| Decision Tree optimasi | 0,9173 | 0,9227 |
+| Random Forest bawaan | 0,9352 | 0,9473 |
+| Random Forest optimasi | 0,9318 | 0,9508 |
+| Decision Tree pangkas (interpretasi) | 0,8283 | 0,8862 |
 
-Analisis dilakukan secara terpisah untuk masing-masing aplikasi.
+## Cara menjalankan
+Notebook dibuat untuk Google Colab (GPU untuk pelabelan IndoBERT).
 
-## Metode Penelitian
+```bash
+pip install -r requirements.txt
+```
 
-Tahapan dan metode yang digunakan dalam penelitian ini meliputi:
+Notebook memakai struktur folder di Google Drive (variabel `PATHS`). Sesuaikan lokasinya, dan salin berkas data dengan nama yang diminta kode. Pada `cell_pohon_pangkas.py`, isi `PLATFORM` dengan `Tokopedia` atau `Shopee`; berkas yang dibaca ialah `train_<platform>_dedup.csv` dan `test_independen_<platform>_600.csv` (sama dengan `train_<platform>.csv.gz` dan `test_<platform>_600.csv` di folder `data`).
 
-1. Pengumpulan data melalui web scraping Google Play Store.
-2. Pra-pemrosesan teks ulasan.
-3. Statistika deskriptif.
-4. Pelabelan sentimen menggunakan IndoBERT.
-5. Validasi label menggunakan Cohen's Kappa.
-6. Ekstraksi fitur menggunakan TF-IDF (Unigram dan Bigram).
-7. Klasifikasi menggunakan Random Forest dan Decision Tree.
-8. Optimasi hyperparameter menggunakan RandomizedSearchCV.
-9. Evaluasi model menggunakan Accuracy, Precision, Recall, F1-Score, F1-Macro, dan Confusion Matrix.
-10. Uji McNemar.
-11. Ekstraksi IF–THEN Rules dari Decision Tree.
-
-## Struktur Repository
-
-Repository ini memuat dua kelompok hasil penelitian, yaitu:
-
-### 1. Shopee
-
-Berisi file notebook analisis sentimen:
-
-- `Analisis_Sentimen_Shopee_RF_DT.ipynb` — notebook pengolahan data dan pemodelan Random Forest serta Decision Tree.
-- `IF_THEN_Rules` — kumpulan hasil ekstraksi aturan keputusan Decision Tree.
-- `Validasi_Kappa` — file pendukung anotasi dan validasi sentimen menggunakan Cohen's Kappa.
-- `requirements.txt` — daftar library Python yang dibutuhkan untuk menjalankan program.
-
-### 2. Tokopedia
-
-Berisi data, kode program, dan hasil pengolahan analisis sentimen Tokopedia yang disimpan secara terpisah dari Shopee.
-
-*Catatan: Nama dan isi file Tokopedia mengikuti file yang tersedia dalam repository.*
-
-## Teknologi dan Library
-
-Penelitian ini menggunakan:
-
-- Python
-- Google Colab
-- Pandas
-- NumPy
-- Scikit-learn
-- Transformers
-- PyTorch
-- Matplotlib
-- Seaborn
-- NLTK
-- WordCloud
-
-## Cara Menjalankan Program
-
-1. Buka file notebook `.ipynb` menggunakan Google Colab.
-2. Siapkan dataset sesuai dengan kebutuhan notebook.
-3. Hubungkan Google Drive apabila notebook menggunakan penyimpanan Google Drive.
-4. Instal library yang diperlukan menggunakan `requirements.txt`.
-5. Jalankan setiap cell notebook secara berurutan.
-6. Periksa hasil pra-pemrosesan, statistika deskriptif, pelabelan, pemodelan, dan evaluasi.
-
-## Hasil Penelitian
-
-Repository ini menyediakan dokumentasi proses pengolahan data, pelabelan sentimen, validasi anotasi, pemodelan, evaluasi kinerja algoritma, dan ekstraksi aturan keputusan IF–THEN untuk analisis sentimen Shopee dan Tokopedia.
-
-## Catatan
-
-Data yang digunakan merupakan ulasan pengguna aplikasi dari Google Play Store, bukan ulasan produk atau transaksi marketplace.
-
-Repository ini dibuat sebagai dokumentasi pendukung penelitian akademik.
+## Catatan data
+Data berasal dari ulasan publik Google Play. Kolom identitas ulasan (`reviewId`) tidak disertakan. Data hanya untuk keperluan penelitian.
